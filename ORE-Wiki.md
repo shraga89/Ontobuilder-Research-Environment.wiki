@@ -1,5 +1,7 @@
 # Welcome to the ORE
 
+![about.gif](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/3183918637-about.gif)
+
 The Ontobuilder Research Environment (ORE) is designed to provide students and researchers in schema matching and related fields a jump-start in designing and running experiments. 
 Development of ORE is managed by [Roee Shraga](https://sites.google.com/view/roee-shraga), PhD. student at the Technion under the academic guidance of [Avigdor Gal](http://ie.technion.ac.il/~avigal), DSc.  
 

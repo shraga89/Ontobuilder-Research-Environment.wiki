@@ -10,17 +10,17 @@ Wiki purposes:
 * Keep track of the different experiments available through the Ontobuilder Research Environment by supplying researchers with a platform and standard format for documenting their experiments.  
 * Provide basic guidance in the usage and development of the Research Environment for students and researchers at Technion.  
 
-[[Installation|Installation]]
+[Installation](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Installation.wiki)  
 
-[[Usage|Usage]]
+[Usage](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Usage.wiki)  
 
-[[MatchingSystems|Matching Systems]]
+[MatchingSystems](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/MatchingSystems.textile)  
 
-[[Datasets|Datasets]]
+[Datasets](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Datasets.wiki)
 
-[[Statistics|Statistics]]
+[Statistics](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Statistics.md)  
 
-[[Experiments|Experiments]]
+[Experiments](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Experiments.wiki)  
 
 
 === Terms you should know ===  
@@ -40,8 +40,4 @@ The ORE provides the opportunity to run two kinds of experiments:
 
 Note that ORE will check if the experiment, requested by command line, is a Holistic Experiment and if so will load random or named SCHEMA IDs (instead of loading random or named schema-PAIR IDs).  
 
-
-=== Additions ===  
-* **[[https://bitbucket.org/tomers77/ontobuilder-research-environment/wiki/NewFLM|Create a new First Line Matcher]]**  
-* ** [[https://bitbucket.org/tomers77/ontobuilder-research-environment/wiki/How%20to%20create%20a%20new%20Experiment|Create a new Experiment]]**  
-\\\\[[Contributors|Contributors]]  
+[Contributors](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Contributors.wiki)  

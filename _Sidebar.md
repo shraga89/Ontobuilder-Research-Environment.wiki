@@ -1,6 +1,6 @@
 [Home](https://github.com/shraga89/Ontobuilder-Research-Environment/wiki/ORE-Wiki)
 
-[Installation](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Installation.wiki)  
+[Installation](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Installation.md)  
 
 [Usage](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/master/wiki/Usage.wiki)  
 

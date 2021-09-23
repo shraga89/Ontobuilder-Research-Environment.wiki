@@ -18,4 +18,4 @@ https://github.com/shraga89?tab=packages&repo_name=Ontobuilder-Research-Environm
 
 ## Usage
 
-For usage examples see the TestMatchHandler file.
+For usage examples see the [TestMatchHandler](https://github.com/shraga89/Ontobuilder-Research-Environment/blob/add_pom/src/test/java/ac/technion/schemamatching/matching/MatchHandlerTest.java) file.
